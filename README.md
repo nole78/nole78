@@ -65,6 +65,7 @@ A self-hosted platform built by a team of four at **LauzHack 2026** that keeps a
 - Embeddings with `text-embedding-3-small` stored in PostgreSQL with pgvector, searched by nearest-neighbour cosine similarity over an HNSW index
 - Idempotent ingestion: chunks hashed with the model id, synced in batches, stale vectors removed
 - Chat and embedding model calls through Koog, with structured JSON replies validated against the retrieved evidence and a single retry on bad output
+- First prototyped in C# with Microsoft.Extensions.AI, then ported to Kotlin and Koog so the AI layer fits the Kotlin Multiplatform codebase
 - Grounded AI services: resource classifier, business function suggester, finding explainer, and report drafter; no matching evidence means no model call and no made-up answer
 - Offline fake embedder and chat model so the whole pipeline runs and is tested without an API key
 
@@ -155,6 +156,6 @@ A team-based .NET application featuring role-based authentication, XML-based per
 
 ## Contact
 
-- **Email:** [daki.nole@email.com](mailto:daki.nole@email.com)
+- **Email:** [daki.nole@gmail.com](mailto:daki.nole@gmail.com)
 - **LinkedIn:** [linkedin.com/in/novakovic-david](https://linkedin.com/in/novakovic-david)
 - **GitHub:** [github.com/nole78](https://github.com/nole78)

@@ -57,7 +57,7 @@ I enjoy designing maintainable systems, working with layered and clean architect
 
 ### DORAi — AI-Assisted DORA Compliance Platform
 
-A self-hosted platform built by a team of four at **LauzHack 2026** that keeps a financial entity's DORA Register of Information in sync with its real Azure and AWS cloud. It scans cloud resources and Terraform plans, checks them against the register with fixed rules, and uses AI to classify resources and explain findings, always with a citation from the regulation.
+A self-hosted platform built by a team of four at **LauzHack 2026 (EPFL Hackathon)** that keeps a financial entity's DORA Register of Information in sync with its real Azure and AWS cloud. It scans cloud resources and Terraform plans, checks them against the register with fixed rules, and uses AI to classify resources and explain findings, always with a citation from the regulation.
 
 **My part: the AI and RAG layer**
 

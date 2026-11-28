@@ -23,6 +23,7 @@ I enjoy designing maintainable systems, working with layered and clean architect
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
@@ -53,6 +54,23 @@ I enjoy designing maintainable systems, working with layered and clean architect
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
 ## Featured Projects
+
+### DORAi — AI-Assisted DORA Compliance Platform
+
+A self-hosted platform built by a team of four at **LauzHack 2026** that keeps a financial entity's DORA Register of Information in sync with its real Azure and AWS cloud. It scans cloud resources and Terraform plans, checks them against the register with fixed rules, and uses AI to classify resources and explain findings, always with a citation from the regulation.
+
+**My part: the AI and RAG layer**
+
+- Ingestion of the DORA regulation PDFs with Apache PDFBox, chunked by document structure (recitals, article paragraphs, annex template columns, service types) so every citation points to a real article
+- Embeddings with `text-embedding-3-small` stored in PostgreSQL with pgvector, searched by nearest-neighbour cosine similarity over an HNSW index
+- Idempotent ingestion: chunks hashed with the model id, synced in batches, stale vectors removed
+- Chat and embedding model calls through Koog, with structured JSON replies validated against the retrieved evidence and a single retry on bad output
+- Grounded AI services: resource classifier, business function suggester, finding explainer, and report drafter; no matching evidence means no model call and no made-up answer
+- Offline fake embedder and chat model so the whole pipeline runs and is tested without an API key
+
+**Stack:** Kotlin, Ktor, Koog, OpenAI, PostgreSQL, pgvector, Apache PDFBox, Compose Multiplatform
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/DORAi)
 
 ### Turn-Based RPG — Full-Stack Game
 

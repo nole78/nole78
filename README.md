@@ -71,8 +71,8 @@ A self-hosted platform built by a team of four at **LauzHack 2026 (EPFL Hackatho
 
 **Stack:** Kotlin, Ktor, Koog, OpenAI, PostgreSQL, pgvector, Apache PDFBox, Compose Multiplatform
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/DORAi)
-
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/DORAi)  
+[![Website & Download](https://img.shields.io/badge/Website%20%26%20Download-000000?style=flat-square&logo=vercel&logoColor=white)](https://dorai-tau.vercel.app)
 ### Turn-Based RPG — Full-Stack Game
 
 A playable turn-based RPG prototype developed for the **Nordeus Challenge 2026**, built with Unity and ASP.NET Core. The backend is authoritative for combat resolution, while the client reconstructs battles from domain events.

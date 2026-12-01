@@ -53,6 +53,18 @@ I enjoy designing maintainable systems, working with layered and clean architect
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
+## Experience
+
+### Software Engineering Intern, Schneider Electric
+
+*Nov 2026 – Dec 2026 (3-week internship)*
+
+Part of a two-person team building a Fortran-to-C++ migration tool with C# (.NET 10) and C++20.
+
+- Responsible for the back end of the tool: C++ code generation, the runtime library, and verification
+- Built a verification pipeline that compiles the original and the translated program, runs both on the same inputs, and compares output, exit codes, and stop messages
+- Developed a header-only C++20 runtime library that preserves Fortran behavior: 1-based column-major arrays, fixed-length strings, and list-directed input and output
+
 ## Featured Projects
 
 ### DORAi — AI-Assisted DORA Compliance Platform
@@ -114,6 +126,21 @@ The system includes a React client, a layered Express API, a MySQL data layer, a
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/esports-tournament-platform)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://odp-c2-s-tim-01.vercel.app)
 
+### Security Lab — Interactive Laboratory Platform
+
+A modular monolith built by 120+ students as a shared project for the Fundamentals of Information Security course. I work on the identity module.
+
+**My part**
+
+- TOTP multi-factor authentication: enrollment, verification, lockout, and replay protection
+- Unit and PostgreSQL integration tests for MFA, including race conditions between parallel requests
+- Refactoring of the identity module into clear layers
+- Reviews of pull requests from other contributors, and the AGENTS.md rules on code structure and testing
+
+**Stack:** C#, ASP.NET Core (.NET 10), EF Core, PostgreSQL, React, TypeScript, NUnit, Moq
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/owlCoder/security-lab)
+
 ### Hack2On — Electricity Analytics Platform
 
 A hackathon project for detecting non-technical losses, analyzing electricity consumption, and monitoring grid outages over a large-scale dataset.
@@ -149,10 +176,9 @@ A team-based .NET application featuring role-based authentication, XML-based per
 
 ## Current Focus
 
-- Expanding the turn-based RPG project
-- Deepening knowledge of distributed-system design patterns
-- Building scalable backend architectures
-- Preparing for software engineering internships
+- Building the C++ code generator for the Fortran-to-C++ migration tool at Schneider Electric
+- Working on the identity module of Security Lab
+- Next: returning to the Esports Tournament Platform to expand its tests, improve client-side caching, and add Redis
 
 ## Contact
 

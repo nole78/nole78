@@ -108,7 +108,7 @@ A playable turn-based RPG prototype developed for the **Nordeus Challenge 2026**
 
 A distributed full-stack platform developed by a team of four students for managing esports teams, tournaments, matches, and player participation.
 
-The system includes a React client, a layered Express API, a MySQL data layer, and a custom Node.js load balancer. Production traffic is routed through the load balancer to multiple backend instances deployed across Render and Railway.
+The system includes a React client, a layered Express API, a MySQL data layer, and a custom Node.js load balancer. Production traffic is routed through the load balancer to multiple backend instances deployed on Render.
 
 **Highlights**
 
@@ -121,7 +121,7 @@ The system includes a React client, a layered Express API, a MySQL data layer, a
 - Layered architecture, Dependency Injection, Repository Pattern, Result Pattern, and SOLID principles
 - N+1 query reduction through bulk retrieval operations
 
-**Stack:** React, TypeScript, Vite, Node.js, Express, MySQL, Docker, Render, Railway, Vercel
+**Stack:** React, TypeScript, Vite, Node.js, Express, MySQL, Docker, Render, Vercel
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/esports-tournament-platform)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://odp-c2-s-tim-01.vercel.app)

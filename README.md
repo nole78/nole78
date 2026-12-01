@@ -128,7 +128,7 @@ The system includes a React client, a layered Express API, a MySQL data layer, a
 
 ### Security Lab — Interactive Laboratory Platform
 
-A modular monolith built by 120+ students as a shared project for the Fundamentals of Information Security course. I work on the identity module.
+A modular monolith built by 120+ students as a shared project for the Fundamentals of Information Security course. I work on identity module.
 
 **My part**
 

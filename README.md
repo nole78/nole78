@@ -139,7 +139,7 @@ A modular monolith built by 120+ students as a shared project for the Fundamenta
 
 **Stack:** C#, ASP.NET Core (.NET 10), EF Core, PostgreSQL, React, TypeScript, NUnit, Moq
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/owlCoder/security-lab)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/security-lab)
 
 ### Hack2On — Electricity Analytics Platform
 

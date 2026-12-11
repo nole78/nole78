@@ -115,10 +115,10 @@ A distributed platform for esports teams, tournaments, and matches, built by a t
 
 ### Security Lab — Interactive Laboratory Platform
 
-A modular monolith built by 120+ students for the Fundamentals of Information Security course. I work on the identity module.
+A modular monolith built by 120+ students for the Fundamentals of Information Security course. I worked on the identity module.
 
 - TOTP multi-factor authentication with lockout and replay protection, covered by unit and PostgreSQL integration tests
-- Refactoring the identity module into clear layers and reviewing other contributors' pull requests
+- Refactored the identity module into clear layers and reviewed other contributors' pull requests
 
 **Stack:** C#, ASP.NET Core (.NET 10), EF Core, PostgreSQL, React, TypeScript, NUnit, Moq
 
@@ -147,7 +147,7 @@ A hackathon project for detecting non-technical losses and monitoring outages on
 
 ## Current Focus
 
-- Working on the identity module of Security Lab
+- Extending Fortran2Cpp from single files to whole codebases: multiple source files, `MODULE`/`USE`, and external procedures
 - Next: returning to the Esports Tournament Platform to expand its tests, improve client-side caching, and add Redis
 
 ## Contact

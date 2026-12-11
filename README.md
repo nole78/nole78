@@ -57,47 +57,43 @@ I enjoy designing maintainable systems, working with layered and clean architect
 
 ### Software Engineering Intern, Schneider Electric
 
-*Nov 2026 – Dec 2026 (3-week internship)*
+*Nov 2026 – Dec 2026 · 3-week internship*
 
-Part of a two-person team building a Fortran-to-C++ migration tool with C# (.NET 10) and C++20.
+In a team of two, built **Fortran2Cpp**, a tool that translates a subset of Fortran 90 into readable C++20 and checks that the translation behaves exactly like the gfortran build. Released as v1.1.0, installable as a .NET tool.
 
-- Responsible for the back end of the tool: C++ code generation, the runtime library, and verification
-- Built a verification pipeline that compiles the original and the translated program, runs both on the same inputs, and compares output, exit codes, and stop messages
-- Developed a header-only C++20 runtime library that preserves Fortran behavior: 1-based column-major arrays, fixed-length strings, and list-directed input and output
+- Owned the back end: C++ code generation, a header-only C++20 runtime (1-based column-major arrays, fixed-length strings, list-directed I/O), and verification
+- Verification pipeline that compiles the original and the translation, runs both on the same inputs, and compares output, exit codes, and `STOP` messages
+- Optional local AI (Ollama) that suggests readable names; suggestions are applied through the symbol table and re-verified, so the model can never change program logic
+- CLI, release workflow, and a Claude Code plugin that lets agents use the tool
+
+**Stack:** C#, .NET 10, ANTLR, C++20, gfortran, Ollama, xUnit, GitHub Actions
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/fortran-to-cpp)
 
 ## Featured Projects
 
 ### DORAi — AI-Assisted DORA Compliance Platform
 
-A self-hosted platform built by a team of four at **LauzHack 2026 (EPFL Hackathon)** that keeps a financial entity's DORA Register of Information in sync with its real Azure and AWS cloud. It scans cloud resources and Terraform plans, checks them against the register with fixed rules, and uses AI to classify resources and explain findings, always with a citation from the regulation.
+Built by a team of four at **LauzHack 2026 (EPFL Hackathon)**: a self-hosted platform that keeps a financial entity's DORA Register of Information in sync with its real Azure and AWS cloud, using AI to classify resources and explain findings with citations from the regulation.
 
 **My part: the AI and RAG layer**
 
-- Ingestion of the DORA regulation PDFs with Apache PDFBox, chunked by document structure (recitals, article paragraphs, annex template columns, service types) so every citation points to a real article
-- Embeddings with `text-embedding-3-small` stored in PostgreSQL with pgvector, searched by nearest-neighbour cosine similarity over an HNSW index
-- Idempotent ingestion: chunks hashed with the model id, synced in batches, stale vectors removed
-- Chat and embedding model calls through Koog, with structured JSON replies validated against the retrieved evidence and a single retry on bad output
-- First prototyped in C# with Microsoft.Extensions.AI, then ported to Kotlin and Koog so the AI layer fits the Kotlin Multiplatform codebase
-- Grounded AI services: resource classifier, business function suggester, finding explainer, and report drafter; no matching evidence means no model call and no made-up answer
-- Offline fake embedder and chat model so the whole pipeline runs and is tested without an API key
+- Structure-aware ingestion of the DORA regulation, so every citation points to a real article
+- Embeddings in PostgreSQL with pgvector, idempotent ingestion, nearest-neighbour search over an HNSW index
+- Grounded AI services with validated JSON replies: no matching evidence means no model call
+- Offline fake models, so the whole pipeline is tested without an API key
 
-**Stack:** Kotlin, Ktor, Koog, OpenAI, PostgreSQL, pgvector, Apache PDFBox, Compose Multiplatform
+**Stack:** Kotlin, Ktor, Koog, OpenAI, PostgreSQL, pgvector, Compose Multiplatform
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/DORAi)  
 [![Website & Download](https://img.shields.io/badge/Website%20%26%20Download-000000?style=flat-square&logo=vercel&logoColor=white)](https://dorai-tau.vercel.app)
+
 ### Turn-Based RPG — Full-Stack Game
 
-A playable turn-based RPG prototype developed for the **Nordeus Challenge 2026**, built with Unity and ASP.NET Core. The backend is authoritative for combat resolution, while the client reconstructs battles from domain events.
+A playable turn-based RPG prototype for the **Nordeus Challenge 2026**, built with Unity and ASP.NET Core.
 
-**Highlights**
-
-- Server-authoritative turn-based combat
-- Event-driven battle reconstruction for damage, healing, and status effects
-- Five-node encounter map with replayable fights
-- Move learning and loadout management
-- XP-based progression and stat scaling
-- Single-slot save and load system
-- Modular client architecture built around `GameManager`, `BattleManager`, and `ApiClient`
+- Server-authoritative combat; the client rebuilds battles from domain events
+- Encounter map, move loadouts, XP progression, and save/load
 
 **Stack:** Unity, C#, ASP.NET Core, .NET 8, REST APIs, ScriptableObject architecture
 
@@ -106,20 +102,11 @@ A playable turn-based RPG prototype developed for the **Nordeus Challenge 2026**
 
 ### Esports Tournament Platform
 
-A distributed full-stack platform developed by a team of four students for managing esports teams, tournaments, matches, and player participation.
+A distributed platform for esports teams, tournaments, and matches, built by a team of four students.
 
-The system includes a React client, a layered Express API, a MySQL data layer, and a custom Node.js load balancer. Production traffic is routed through the load balancer to multiple backend instances deployed on Render.
-
-**Highlights**
-
-- Tournament, team, lineup, and player management
-- Automated bracket generation and match progression
-- JWT authentication and role-based authorization
-- Audit logging and administrative dashboards
-- Custom load balancer with health monitoring
-- Weighted Round Robin, Round Robin, Least Connections, and IP Hash strategies
-- Layered architecture, Dependency Injection, Repository Pattern, Result Pattern, and SOLID principles
-- N+1 query reduction through bulk retrieval operations
+- Automated bracket generation, JWT auth, role-based access, and audit logging
+- Custom Node.js load balancer with health checks and four routing strategies, in front of multiple backend instances on Render
+- Layered architecture with DI, Repository and Result patterns
 
 **Stack:** React, TypeScript, Vite, Node.js, Express, MySQL, Docker, Render, Vercel
 
@@ -128,14 +115,10 @@ The system includes a React client, a layered Express API, a MySQL data layer, a
 
 ### Security Lab — Interactive Laboratory Platform
 
-A modular monolith built by 120+ students as a shared project for the Fundamentals of Information Security course. I work on identity module.
+A modular monolith built by 120+ students for the Fundamentals of Information Security course. I work on the identity module.
 
-**My part**
-
-- TOTP multi-factor authentication: enrollment, verification, lockout, and replay protection
-- Unit and PostgreSQL integration tests for MFA, including race conditions between parallel requests
-- Refactoring of the identity module into clear layers
-- Reviews of pull requests from other contributors, and the AGENTS.md rules on code structure and testing
+- TOTP multi-factor authentication with lockout and replay protection, covered by unit and PostgreSQL integration tests
+- Refactoring the identity module into clear layers and reviewing other contributors' pull requests
 
 **Stack:** C#, ASP.NET Core (.NET 10), EF Core, PostgreSQL, React, TypeScript, NUnit, Moq
 
@@ -143,15 +126,9 @@ A modular monolith built by 120+ students as a shared project for the Fundamenta
 
 ### Hack2On — Electricity Analytics Platform
 
-A hackathon project for detecting non-technical losses, analyzing electricity consumption, and monitoring grid outages over a large-scale dataset.
+A hackathon project for detecting non-technical losses and monitoring outages on a large electricity dataset.
 
-**Highlights**
-
-- Non-technical loss analytics and top-offender detection
-- Feeder anomaly scoring and classification
-- Interactive power-grid visualization
-- Real-time and historical outage tracking
-- Data-driven dashboards backed by optimized queries
+- Loss analytics, feeder anomaly scoring, and an interactive grid map with real-time and historical outages
 
 **Stack:** Next.js, React, TypeScript, Tailwind CSS, Leaflet, ASP.NET Core Web API, Dapper, SQL Server
 
@@ -176,7 +153,6 @@ A team-based .NET application featuring role-based authentication, XML-based per
 
 ## Current Focus
 
-- Building the C++ code generator for the Fortran-to-C++ migration tool at Schneider Electric
 - Working on the identity module of Security Lab
 - Next: returning to the Esports Tournament Platform to expand its tests, improve client-side caching, and add Redis
 

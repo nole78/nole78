@@ -59,7 +59,7 @@ I enjoy designing maintainable systems, working with layered and clean architect
 
 *Nov 2026 – Dec 2026 · 3-week internship*
 
-In a team of two, built **Fortran2Cpp**, a tool that translates a subset of Fortran 90 into readable C++20 and checks that the translation behaves exactly like the gfortran build. Released as v1.1.0, installable as a .NET tool.
+In a team of two, built **Fortran2Cpp**, a tool that translates a subset of Fortran 90 into readable C++20 and checks that the translation behaves exactly like the gfortran build. Released as v1.1.0, installable as a .NET tool and Claude Code plugin.
 
 - Owned the back end: C++ code generation, a header-only C++20 runtime (1-based column-major arrays, fixed-length strings, list-directed I/O), and verification
 - Verification pipeline that compiles the original and the translation, runs both on the same inputs, and compares output, exit codes, and `STOP` messages

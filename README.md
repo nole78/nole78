@@ -135,12 +135,6 @@ A hackathon project for detecting non-technical losses and monitoring outages on
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/electricity-ntl-detection)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://ntl-detection-system-iota.vercel.app)
 
-### Winery Management System
-
-A team-based .NET application featuring role-based authentication, XML-based persistence, layered architecture, and SOLID-oriented development practices.
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nole78/ers_T02_tim04)
-
 ## Engineering Interests
 
 - Distributed systems and service reliability
